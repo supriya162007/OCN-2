@@ -49,38 +49,21 @@ Key points:
   - Defines the acceptance cone of the fiber.  
   - Light must enter within this cone to be transmitted properly; otherwise, it refracts out of the core.  
 
----
+
 ## Circuit diagram
-
-
 <img width="1200" height="1600" alt="LED" src="https://github.com/user-attachments/assets/63eb3148-1b18-48c6-9fc4-655e38172f32" />
 
----
-
 ## TABULATION LED Characteristics (850 nm)
-
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+<img width="606" height="1023" alt="WhatsApp Image 2026-12-07 at 8 31 53 PM" src="https://github.com/user-attachments/assets/fa45535f-ddd0-46b0-b213-1184ef03d1ed" />
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
 ## TABULATION LASER Characteristics (1310 nm)
-
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
----
+<img width="576" height="1024" alt="WhatsApp Image 2026-12-07 at 8 31 58 PM" src="https://github.com/user-attachments/assets/95cb58cd-e970-4f73-a740-4bde5644efcb" />
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
+<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/0f52bfca-11e2-4110-819e-16749c37bb78" />
 
----
 
 ## RESULT
 - The VI characteristics of the fiber optic LED and LASER were studied.  
-
